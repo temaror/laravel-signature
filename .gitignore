@@ -1,0 +1,5 @@
+# Корень проекта (вложенный laravel/.gitignore действует для laravel/)
+.idea/
+.DS_Store
+Thumbs.db
+*.log
